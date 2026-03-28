@@ -1,0 +1,4 @@
+payment_id,order_id,payment_method,amount
+1001,101,card,50.00
+1002,102,paypal,25.00
+1003,104,card,60.00
